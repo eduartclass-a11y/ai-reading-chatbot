@@ -647,7 +647,7 @@ function fitSheet() {
   const over = sheet.getBoundingClientRect().height - avail;
   if (over > 0) {
     const h = document.getElementById('picture').getBoundingClientRect().height;
-    sheet.style.setProperty('--pic-max', Math.max(140, Math.floor(h - over - 1)) + 'px');
+    sheet.style.setProperty('--pic-max', Math.max(120, Math.floor(h - over - 1)) + 'px');
   }
 }
 
